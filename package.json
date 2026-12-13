@@ -1,0 +1,32 @@
+{
+  "name": "opencode-hot-standby",
+  "version": "2.1.0",
+  "description": "Proactive Hot-Standby Quota & Task-Aware Model Router for OpenCode: pre-verifies standby models, monitors rate-limit headers, and routes by task (code/vision/video/general).",
+  "type": "module",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "hot-standby.example.json",
+    "install.ps1",
+    "README.md"
+  ],
+  "scripts": {
+    "check": "node --check index.js",
+    "test": "node --test tests/standby.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "model-router",
+    "hot-standby",
+    "quota",
+    "nvidia",
+    "openkilo"
+  ],
+  "license": "MIT"
+}
